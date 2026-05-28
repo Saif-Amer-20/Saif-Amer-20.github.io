@@ -1,0 +1,34 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(128 128) rotate(90) scale(112)">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset="0.62" stop-color="#DDE9F7"/>
+      <stop offset="1" stop-color="#BFD0E3"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="88" y1="72" x2="171" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F9FC"/>
+      <stop offset="1" stop-color="#C8D5E3"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="64" y1="44" x2="188" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EE7FF"/>
+      <stop offset="1" stop-color="#8A7CFF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="124" fill="url(#bg)"/>
+  <path d="M80 126C80 90.6538 101.49 62 128 62C154.51 62 176 90.6538 176 126V153C176 176.748 154.51 196 128 196C101.49 196 80 176.748 80 153V126Z" fill="url(#skin)"/>
+  <path d="M84 106C84 82.2518 103.252 63 127 63H129C152.748 63 172 82.2518 172 106V118C161.635 114.305 151.987 106.914 145 97C132.994 111.404 117.493 120.897 99 124L84 126V106Z" fill="#E8EFF7"/>
+  <path d="M95 92C103 76 118 67 136 67C150 67 164 73 172 85" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+  <path d="M101 156C110 165.333 119 170 128 170C137 170 146 165.333 155 156" stroke="#95A6BA" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="108" cy="123" rx="11" ry="14" fill="#7D8FA3"/>
+  <ellipse cx="148" cy="123" rx="11" ry="14" fill="#7D8FA3"/>
+  <ellipse cx="108" cy="123" rx="5" ry="7" fill="#F8FBFF"/>
+  <ellipse cx="148" cy="123" rx="5" ry="7" fill="#F8FBFF"/>
+  <path d="M128 126V145" stroke="#8A9CAF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M122 150C124.667 152 128 153 132 153" stroke="#8A9CAF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M92 111L77 103" stroke="#A8B9CC" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M164 111L179 103" stroke="#A8B9CC" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="77" cy="103" r="8" fill="#DEE8F2"/>
+  <circle cx="179" cy="103" r="8" fill="#DEE8F2"/>
+  <path d="M97 183C108 190 118.333 193.5 128 193.5C137.667 193.5 148 190 159 183" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="128" cy="128" r="123" stroke="rgba(255,255,255,0.26)" stroke-width="2"/>
+</svg>

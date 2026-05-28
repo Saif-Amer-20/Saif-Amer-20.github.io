@@ -1,0 +1,3 @@
+Placeholder GLB asset for AI OS Portfolio.
+Replace this file with the production robot model at the same path.
+The app is designed to fall back to a procedural robot if this asset is missing or invalid.
